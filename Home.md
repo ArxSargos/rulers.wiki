@@ -2,12 +2,14 @@
 rulers bookmarklet - tool for checking pixel perfection and alignment of elements on page.
 
 TODO:
-- import/export of rulers
 - relative positioning
 - color settings
 - comment classes (jsDoc)
 - picture on background
 - ...
+
+DONE: 
+- import/export of rulers
 
 ![](https://raw.githubusercontent.com/ArxSargos/rulers/master/preview.png)
 
